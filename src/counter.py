@@ -1,3 +1,7 @@
+# counter
+# ------------
+# Implement a counter class that can increment, decrement (not below zero), and report its value.
+
 class Counter:
     def __init__(self):
         raise NotImplementedError
