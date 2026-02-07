@@ -1,0 +1,9 @@
+class Counter:
+    def __init__(self):
+        raise NotImplementedError
+    def increment(self):
+        raise NotImplementedError
+    def decrement(self):
+        raise NotImplementedError
+    def get_value(self):
+        raise NotImplementedError
